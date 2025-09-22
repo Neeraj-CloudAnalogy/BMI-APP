@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="BMI_CALCULATION">BMI CALCULATION APP</string>
+    <string name="wt">Enter your Weight</string>
+    <string name="htf">Enter your Height (Feet)</string>
+    <string name="hti">Enter your Height (Inch)</string>
+    <string name="calbmi">CALCULATE BMI</string>
+    <string name="res">RESULT</string>
+
+
+
+</resources>
